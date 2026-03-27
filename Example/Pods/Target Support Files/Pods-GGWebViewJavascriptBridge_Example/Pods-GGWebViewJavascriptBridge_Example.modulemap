@@ -1,0 +1,6 @@
+framework module Pods_GGWebViewJavascriptBridge_Example {
+  umbrella header "Pods-GGWebViewJavascriptBridge_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}

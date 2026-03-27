@@ -1,0 +1,6 @@
+framework module GGWebViewJavascriptBridge {
+  umbrella header "GGWebViewJavascriptBridge-umbrella.h"
+
+  export *
+  module * { export * }
+}
