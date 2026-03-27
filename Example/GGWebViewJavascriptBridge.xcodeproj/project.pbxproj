@@ -63,10 +63,10 @@
 		7E91FFA023B667F8448252FE /* Pods-GGWebViewJavascriptBridge_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-GGWebViewJavascriptBridge_Tests.debug.xcconfig"; path = "Target Support Files/Pods-GGWebViewJavascriptBridge_Tests/Pods-GGWebViewJavascriptBridge_Tests.debug.xcconfig"; sourceTree = "<group>"; };
 		873B8AEA1B1F5CCA007FD442 /* Main.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = Main.storyboard; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		87A3CC3B242A4BA26AC3D58B /* Pods-GGWebViewJavascriptBridge_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-GGWebViewJavascriptBridge_Example.debug.xcconfig"; path = "Target Support Files/Pods-GGWebViewJavascriptBridge_Example/Pods-GGWebViewJavascriptBridge_Example.debug.xcconfig"; sourceTree = "<group>"; };
-		9E84AD51FDAE45B2DA933E9F /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
-		B6351EE68BCA4BD8F8782B39 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; name = README.md; path = ../README.md; sourceTree = "<group>"; };
+		9E84AD51FDAE45B2DA933E9F /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
+		B6351EE68BCA4BD8F8782B39 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = ../README.md; sourceTree = "<group>"; };
 		C0517EF0E7FD9880D4538F3B /* Pods_GGWebViewJavascriptBridge_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_GGWebViewJavascriptBridge_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		E54C9E3E7B3632FF20680A1C /* GGWebViewJavascriptBridge.podspec */ = {isa = PBXFileReference; includeInIndex = 1; name = GGWebViewJavascriptBridge.podspec; path = ../GGWebViewJavascriptBridge.podspec; sourceTree = "<group>"; };
+		E54C9E3E7B3632FF20680A1C /* GGWebViewJavascriptBridge.podspec */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = GGWebViewJavascriptBridge.podspec; path = ../GGWebViewJavascriptBridge.podspec; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -193,7 +193,6 @@
 				7E91FFA023B667F8448252FE /* Pods-GGWebViewJavascriptBridge_Tests.debug.xcconfig */,
 				6A8EC3F78246DCE7CA49A004 /* Pods-GGWebViewJavascriptBridge_Tests.release.xcconfig */,
 			);
-			name = Pods;
 			path = Pods;
 			sourceTree = "<group>";
 		};
@@ -258,6 +257,7 @@
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				English,
 				en,
 				Base,
 			);
@@ -497,6 +497,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "GGWebViewJavascriptBridge/GGWebViewJavascriptBridge-Prefix.pch";
 				INFOPLIST_FILE = "GGWebViewJavascriptBridge/GGWebViewJavascriptBridge-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				MODULE_NAME = ExampleApp;
 				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.demo.${PRODUCT_NAME:rfc1034identifier}";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -513,6 +514,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "GGWebViewJavascriptBridge/GGWebViewJavascriptBridge-Prefix.pch";
 				INFOPLIST_FILE = "GGWebViewJavascriptBridge/GGWebViewJavascriptBridge-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				MODULE_NAME = ExampleApp;
 				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.demo.${PRODUCT_NAME:rfc1034identifier}";
 				PRODUCT_NAME = "$(TARGET_NAME)";

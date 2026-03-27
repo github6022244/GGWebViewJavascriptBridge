@@ -1,5 +1,5 @@
 PODS:
-  - GGWebViewJavascriptBridge (0.1.0)
+  - GGWebViewJavascriptBridge (0.1.1)
 
 DEPENDENCIES:
   - GGWebViewJavascriptBridge (from `../`)
@@ -9,8 +9,8 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  GGWebViewJavascriptBridge: 2ca0e6020cfb5ebaa96981cf0c3aa4209bd9777a
+  GGWebViewJavascriptBridge: 31a4a8495fe82cf426f95d2239a2676dcd9177f2
 
-PODFILE CHECKSUM: 9c4ef7db89ec383b242799f282299bff01fca5f1
+PODFILE CHECKSUM: 80567611b9168ca1e59d3d68e48a36e802c478d2
 
 COCOAPODS: 1.15.2

@@ -10,6 +10,9 @@
 #endif
 #endif
 
+#import "WebViewJavascriptBridgeBase.h"
+#import "WebViewJavascriptBridge_JS.h"
+#import "WKWebViewJavascriptBridge.h"
 
 FOUNDATION_EXPORT double GGWebViewJavascriptBridgeVersionNumber;
 FOUNDATION_EXPORT const unsigned char GGWebViewJavascriptBridgeVersionString[];
