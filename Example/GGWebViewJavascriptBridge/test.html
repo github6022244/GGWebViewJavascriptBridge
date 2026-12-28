@@ -1,0 +1,35 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+<body style='margin:20px;font-size:16px;'>
+    <h3>JS ↔ OC 双向通信</h3>
+    <button onclick='sendToOC()'>JS发送消息给OC</button>
+    <br/><br/>
+    <div id='result'></div>
+    <script>
+        // ===== Lision WKWebViewJavascriptBridge 官方原版JS，不要改名字！=====
+        function setupWebViewJavascriptBridge(callback) {
+            if (window.WebViewJavascriptBridge) { return callback(WebViewJavascriptBridge); }
+            if (window.WVJBCallbacks) { return window.WVJBCallbacks.push(callback); }
+            window.WVJBCallbacks = [callback];
+            var iframe = document.createElement('iframe');
+            iframe.style.display = 'none';
+            iframe.src = 'https://__bridge_loaded__';
+            document.documentElement.appendChild(iframe);
+            setTimeout(function(){iframe.remove()},0);
+        }
+        setupWebViewJavascriptBridge(function(bridge){
+            bridge.registerHandler('ocCallJs', function(data, cb){
+                document.getElementById('result').innerText = data;
+                cb('JS收到OC消息了 ✅');
+            })
+        })
+        function sendToOC() {
+            window.WebViewJavascriptBridge.callHandler('jsCallOc', {msg:'来自H5页面的消息'}, function(res){
+                document.getElementById('result').innerText = 'OC返回：' + res;
+            })
+        }
+    </script>
+</body>
+</html>

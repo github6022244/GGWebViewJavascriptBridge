@@ -7,23 +7,23 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		10808B64730B289F36867104C4F96C82 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D946B4DC234269346E83D58A22D4A4B3 /* UIKit.framework */; };
 		319B38DC3158D51EB57A8442E0405487 /* Pods-GGWebViewJavascriptBridge_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 715A1F4FF287801F37D96DAA4F36DFA4 /* Pods-GGWebViewJavascriptBridge_Example-dummy.m */; };
 		35C41B887DA9DE04470801E019B25B6C /* WebViewJavascriptBridgeBase.h in Headers */ = {isa = PBXBuildFile; fileRef = F2A3B173524BB7DB4631991E096CD513 /* WebViewJavascriptBridgeBase.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		412B9E69863C1477AD2DD4F47A288DA1 /* Pods-GGWebViewJavascriptBridge_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 8271B331B0870E4178185A0C759EB39D /* Pods-GGWebViewJavascriptBridge_Tests-dummy.m */; };
+		5329A5F71F2BB396386BD9DFB3D295BF /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5F1A66FB6C715E48E268ADF46834F539 /* UIKit.framework */; };
 		5CAEE0C0CBB11F462C4F3ADE648734DC /* Pods-GGWebViewJavascriptBridge_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 30B602EC6CCDB0ADC65FE3D87ACDA76F /* Pods-GGWebViewJavascriptBridge_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		76059C3BB66A4A3241BF9CC790716D6B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1A77ED742482E09FE9C3B3D716355F37 /* Foundation.framework */; };
+		7C4DBFFD73C147153E461965431E8625 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7F12FDC750F7E280FE5A1922A17DB6CF /* Foundation.framework */; };
 		7D8C68D2E28791EEB01A955A3BCBEAF9 /* WebViewJavascriptBridge_JS.h in Headers */ = {isa = PBXBuildFile; fileRef = 8FA74C9EF88469FD2D68A15CADD466EA /* WebViewJavascriptBridge_JS.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		80ADF768FB54F69763FDB5DF71093B44 /* WebViewJavascriptBridgeBase.m in Sources */ = {isa = PBXBuildFile; fileRef = 4748096512E810A72590A20844E35F2B /* WebViewJavascriptBridgeBase.m */; };
 		888EF3F79C4FC8EA73F26759391CB5C2 /* Pods-GGWebViewJavascriptBridge_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = B7461792629296B5AB3CF03933AA97DA /* Pods-GGWebViewJavascriptBridge_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		896166B0E2ECBB0DE4A80663925E4B3B /* GGWebViewJavascriptBridge-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 960BB7ADE38F932448D8DE2B1D6D6DED /* GGWebViewJavascriptBridge-dummy.m */; };
+		8A6F48F04D288800DA4D27E728C8C3BD /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7EB172CEC31203BCE35774601DB1005B /* WebKit.framework */; };
 		8C39E0DA7A73460EBADD5C7F2B0A3930 /* WebViewJavascriptBridge_JS.m in Sources */ = {isa = PBXBuildFile; fileRef = B9DF860ED29B97B6351B580264AFEBEF /* WebViewJavascriptBridge_JS.m */; };
-		91B37F4C828267365EF1FB533B30AE62 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C4E47F1CBAE60BDE9B4DBD63958244A4 /* WebKit.framework */; };
+		93905FBF838B0EE9F4B7DC131D04B194 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7F12FDC750F7E280FE5A1922A17DB6CF /* Foundation.framework */; };
 		B34B0904AA861830C0791594F21F4D44 /* WKWebViewJavascriptBridge.h in Headers */ = {isa = PBXBuildFile; fileRef = 3873114401D2E118D5EF959E5E053A9C /* WKWebViewJavascriptBridge.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		B7629355423A6C58A4DF5E9DEE05B24C /* GGWebViewJavascriptBridge-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F40FAF90885DF01B923853FF9CCEDEBD /* GGWebViewJavascriptBridge-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		DED95545254B6F22F0DEBD7C885C6D52 /* WKWebViewJavascriptBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = 0AF67FC23DFD8316557AAC3F202387EF /* WKWebViewJavascriptBridge.m */; };
-		EB76ECFF5D52AFFD5D87A8C6BCA08C3C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1A77ED742482E09FE9C3B3D716355F37 /* Foundation.framework */; };
-		FEA21757D56E33586454CD07EEAFECC9 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1A77ED742482E09FE9C3B3D716355F37 /* Foundation.framework */; };
+		E5B26262C673302A69C722DF049ED793 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7F12FDC750F7E280FE5A1922A17DB6CF /* Foundation.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -45,7 +45,6 @@
 
 /* Begin PBXFileReference section */
 		0AF67FC23DFD8316557AAC3F202387EF /* WKWebViewJavascriptBridge.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = WKWebViewJavascriptBridge.m; path = GGWebViewJavascriptBridge/Classes/WKWebViewJavascriptBridge.m; sourceTree = "<group>"; };
-		1A77ED742482E09FE9C3B3D716355F37 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		1B31E5DBAFCAA34DBB77E76827E77E12 /* GGWebViewJavascriptBridge-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GGWebViewJavascriptBridge-Info.plist"; sourceTree = "<group>"; };
 		1D49BB643F211C109B56F5E82FB3EA34 /* GGWebViewJavascriptBridge.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GGWebViewJavascriptBridge.release.xcconfig; sourceTree = "<group>"; };
 		24477837C6B3EF3C603207A37C20D642 /* Pods-GGWebViewJavascriptBridge_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGWebViewJavascriptBridge_Example.release.xcconfig"; sourceTree = "<group>"; };
@@ -55,8 +54,11 @@
 		444239B7BFCC783E224ACBBF9A38ECB1 /* Pods-GGWebViewJavascriptBridge_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-GGWebViewJavascriptBridge_Example-frameworks.sh"; sourceTree = "<group>"; };
 		4748096512E810A72590A20844E35F2B /* WebViewJavascriptBridgeBase.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = WebViewJavascriptBridgeBase.m; path = GGWebViewJavascriptBridge/Classes/WebViewJavascriptBridgeBase.m; sourceTree = "<group>"; };
 		4B2B0B8962F2CA3D72AB0A0CF6D7B298 /* GGWebViewJavascriptBridge.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = GGWebViewJavascriptBridge.modulemap; sourceTree = "<group>"; };
+		5F1A66FB6C715E48E268ADF46834F539 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
 		715A1F4FF287801F37D96DAA4F36DFA4 /* Pods-GGWebViewJavascriptBridge_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GGWebViewJavascriptBridge_Example-dummy.m"; sourceTree = "<group>"; };
 		77911EFC7836CD85F1AB8D14BE3BA1A4 /* Pods-GGWebViewJavascriptBridge_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GGWebViewJavascriptBridge_Example"; path = Pods_GGWebViewJavascriptBridge_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7EB172CEC31203BCE35774601DB1005B /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/WebKit.framework; sourceTree = DEVELOPER_DIR; };
+		7F12FDC750F7E280FE5A1922A17DB6CF /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		7F314B94A06013D90C76737D49148B1E /* GGWebViewJavascriptBridge.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GGWebViewJavascriptBridge.debug.xcconfig; sourceTree = "<group>"; };
 		8271B331B0870E4178185A0C759EB39D /* Pods-GGWebViewJavascriptBridge_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GGWebViewJavascriptBridge_Tests-dummy.m"; sourceTree = "<group>"; };
 		88B3D93A5F4CE08A9170544DD4C64724 /* Pods-GGWebViewJavascriptBridge_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GGWebViewJavascriptBridge_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
@@ -72,10 +74,8 @@
 		B1F3CF7605FDF3D79AD23611D74EF913 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
 		B7461792629296B5AB3CF03933AA97DA /* Pods-GGWebViewJavascriptBridge_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GGWebViewJavascriptBridge_Example-umbrella.h"; sourceTree = "<group>"; };
 		B9DF860ED29B97B6351B580264AFEBEF /* WebViewJavascriptBridge_JS.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = WebViewJavascriptBridge_JS.m; path = GGWebViewJavascriptBridge/Classes/WebViewJavascriptBridge_JS.m; sourceTree = "<group>"; };
-		C4E47F1CBAE60BDE9B4DBD63958244A4 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/WebKit.framework; sourceTree = DEVELOPER_DIR; };
 		CB08BCEC061C50B940BDFDCCCDF98CB7 /* Pods-GGWebViewJavascriptBridge_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GGWebViewJavascriptBridge_Tests"; path = Pods_GGWebViewJavascriptBridge_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		CFCF8E556A9BC34383BE0C8C2203F5BD /* Pods-GGWebViewJavascriptBridge_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GGWebViewJavascriptBridge_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
-		D946B4DC234269346E83D58A22D4A4B3 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
 		DD960F9807970012D9DA87189363FF92 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
 		DF9CCA744EBA26DA98C6D876FA03AE4A /* Pods-GGWebViewJavascriptBridge_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGWebViewJavascriptBridge_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		E23DDF6951827299DCC7BD2EC1AC968A /* Pods-GGWebViewJavascriptBridge_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGWebViewJavascriptBridge_Example-acknowledgements.plist"; sourceTree = "<group>"; };
@@ -91,9 +91,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FEA21757D56E33586454CD07EEAFECC9 /* Foundation.framework in Frameworks */,
-				10808B64730B289F36867104C4F96C82 /* UIKit.framework in Frameworks */,
-				91B37F4C828267365EF1FB533B30AE62 /* WebKit.framework in Frameworks */,
+				E5B26262C673302A69C722DF049ED793 /* Foundation.framework in Frameworks */,
+				5329A5F71F2BB396386BD9DFB3D295BF /* UIKit.framework in Frameworks */,
+				8A6F48F04D288800DA4D27E728C8C3BD /* WebKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -101,7 +101,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				76059C3BB66A4A3241BF9CC790716D6B /* Foundation.framework in Frameworks */,
+				93905FBF838B0EE9F4B7DC131D04B194 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -109,7 +109,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				EB76ECFF5D52AFFD5D87A8C6BCA08C3C /* Foundation.framework in Frameworks */,
+				7C4DBFFD73C147153E461965431E8625 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -135,7 +135,7 @@
 		03C5C200A0787E300053CFA8F53CA094 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				76C156042A16F8770F39682A1FB5B3D9 /* iOS */,
+				D0ABBA86BF1D165906C71AA140856ED8 /* iOS */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -157,16 +157,6 @@
 				B1F3CF7605FDF3D79AD23611D74EF913 /* README.md */,
 			);
 			name = Pod;
-			sourceTree = "<group>";
-		};
-		76C156042A16F8770F39682A1FB5B3D9 /* iOS */ = {
-			isa = PBXGroup;
-			children = (
-				1A77ED742482E09FE9C3B3D716355F37 /* Foundation.framework */,
-				D946B4DC234269346E83D58A22D4A4B3 /* UIKit.framework */,
-				C4E47F1CBAE60BDE9B4DBD63958244A4 /* WebKit.framework */,
-			);
-			name = iOS;
 			sourceTree = "<group>";
 		};
 		900C910DCBEEB96466F96D2D860C385B /* Pods-GGWebViewJavascriptBridge_Tests */ = {
@@ -229,6 +219,16 @@
 				A7EEBB16542C1558D039EE040FFE23DE /* Products */,
 				5A9372642D52659B52DD4E5263ED0D5F /* Targets Support Files */,
 			);
+			sourceTree = "<group>";
+		};
+		D0ABBA86BF1D165906C71AA140856ED8 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				7F12FDC750F7E280FE5A1922A17DB6CF /* Foundation.framework */,
+				5F1A66FB6C715E48E268ADF46834F539 /* UIKit.framework */,
+				7EB172CEC31203BCE35774601DB1005B /* WebKit.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 		D1583DC7421A793F77B6FA83F5F54E2D /* Support Files */ = {
@@ -354,7 +354,7 @@
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
 			minimizedProjectReferenceProxies = 0;
-			preferredProjectObjectVersion = 77;
+			preferredProjectObjectVersion = 100;
 			productRefGroup = A7EEBB16542C1558D039EE040FFE23DE /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -436,42 +436,7 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		22C7A1E4A1B94C49DC1077ED632C58AC /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = FDFD7ECB3797A14127AB97D8356711AE /* Pods-GGWebViewJavascriptBridge_Tests.release.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				INFOPLIST_FILE = "Target Support Files/Pods-GGWebViewJavascriptBridge_Tests/Pods-GGWebViewJavascriptBridge_Tests-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-GGWebViewJavascriptBridge_Tests/Pods-GGWebViewJavascriptBridge_Tests.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		458E3F746383307BC5A87D26348CBEAF /* Release */ = {
+		28B0154D2AEE6238586174FDE384145A /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 24477837C6B3EF3C603207A37C20D642 /* Pods-GGWebViewJavascriptBridge_Example.release.xcconfig */;
 			buildSettings = {
@@ -486,9 +451,11 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = "Target Support Files/Pods-GGWebViewJavascriptBridge_Example/Pods-GGWebViewJavascriptBridge_Example-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MACH_O_TYPE = staticlib;
 				MODULEMAP_FILE = "Target Support Files/Pods-GGWebViewJavascriptBridge_Example/Pods-GGWebViewJavascriptBridge_Example.modulemap";
@@ -506,41 +473,7 @@
 			};
 			name = Release;
 		};
-		490C4A71B5B62B7777FEDE4C9C608F90 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 90D0C72BA7171E0D3EF43D3875EA1FE6 /* Pods-GGWebViewJavascriptBridge_Tests.debug.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				INFOPLIST_FILE = "Target Support Files/Pods-GGWebViewJavascriptBridge_Tests/Pods-GGWebViewJavascriptBridge_Tests-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-GGWebViewJavascriptBridge_Tests/Pods-GGWebViewJavascriptBridge_Tests.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		66EA96AD65B9A3CD9783154FE12D863B /* Debug */ = {
+		51B93DB51D1CC1E505A5C098E08DA875 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = DF9CCA744EBA26DA98C6D876FA03AE4A /* Pods-GGWebViewJavascriptBridge_Example.debug.xcconfig */;
 			buildSettings = {
@@ -555,9 +488,11 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = "Target Support Files/Pods-GGWebViewJavascriptBridge_Example/Pods-GGWebViewJavascriptBridge_Example-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MACH_O_TYPE = staticlib;
 				MODULEMAP_FILE = "Target Support Files/Pods-GGWebViewJavascriptBridge_Example/Pods-GGWebViewJavascriptBridge_Example.modulemap";
@@ -574,10 +509,11 @@
 			};
 			name = Debug;
 		};
-		7E2E68D8FF48C92FAA27123609027B76 /* Debug */ = {
+		77408916121BF6010CE15FE983210DEE /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7F314B94A06013D90C76737D49148B1E /* GGWebViewJavascriptBridge.debug.xcconfig */;
+			baseConfigurationReference = 90D0C72BA7171E0D3EF43D3875EA1FE6 /* Pods-GGWebViewJavascriptBridge_Tests.debug.xcconfig */;
 			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
@@ -588,25 +524,28 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				GCC_PREFIX_HEADER = "Target Support Files/GGWebViewJavascriptBridge/GGWebViewJavascriptBridge-prefix.pch";
-				INFOPLIST_FILE = "Target Support Files/GGWebViewJavascriptBridge/GGWebViewJavascriptBridge-Info.plist";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-GGWebViewJavascriptBridge_Tests/Pods-GGWebViewJavascriptBridge_Tests-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/GGWebViewJavascriptBridge/GGWebViewJavascriptBridge.modulemap";
-				PRODUCT_MODULE_NAME = GGWebViewJavascriptBridge;
-				PRODUCT_NAME = GGWebViewJavascriptBridge;
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GGWebViewJavascriptBridge_Tests/Pods-GGWebViewJavascriptBridge_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_VERSION = 4.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
 			name = Debug;
 		};
-		8DE5143C03248BB6CD542DE3963D6F3A /* Debug */ = {
+		90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -659,7 +598,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -672,7 +611,7 @@
 			};
 			name = Debug;
 		};
-		9E406C6AAF85E580207CD97B0044DEAB /* Release */ = {
+		9553C89E183877A5CB2F3C6801BEC129 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -722,7 +661,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -734,7 +673,43 @@
 			};
 			name = Release;
 		};
-		C38E3AD62C3FEA8D583685591DC6BD93 /* Release */ = {
+		B54A814627782D656062EF482093891F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7F314B94A06013D90C76737D49148B1E /* GGWebViewJavascriptBridge.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/GGWebViewJavascriptBridge/GGWebViewJavascriptBridge-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/GGWebViewJavascriptBridge/GGWebViewJavascriptBridge-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GGWebViewJavascriptBridge/GGWebViewJavascriptBridge.modulemap";
+				PRODUCT_MODULE_NAME = GGWebViewJavascriptBridge;
+				PRODUCT_NAME = GGWebViewJavascriptBridge;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		B6DE7178EB8436DF71E36A6664375286 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 1D49BB643F211C109B56F5E82FB3EA34 /* GGWebViewJavascriptBridge.release.xcconfig */;
 			buildSettings = {
@@ -748,10 +723,13 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_PREFIX_HEADER = "Target Support Files/GGWebViewJavascriptBridge/GGWebViewJavascriptBridge-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Target Support Files/GGWebViewJavascriptBridge/GGWebViewJavascriptBridge-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MODULEMAP_FILE = "Target Support Files/GGWebViewJavascriptBridge/GGWebViewJavascriptBridge.modulemap";
 				PRODUCT_MODULE_NAME = GGWebViewJavascriptBridge;
@@ -759,7 +737,45 @@
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
 				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		E44C45051F52AC18D5D4C98D5EA499FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FDFD7ECB3797A14127AB97D8356711AE /* Pods-GGWebViewJavascriptBridge_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-GGWebViewJavascriptBridge_Tests/Pods-GGWebViewJavascriptBridge_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GGWebViewJavascriptBridge_Tests/Pods-GGWebViewJavascriptBridge_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -773,8 +789,8 @@
 		190DCD8D3F5FD29E44DBB83736C7FB0C /* Build configuration list for PBXNativeTarget "Pods-GGWebViewJavascriptBridge_Example" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				66EA96AD65B9A3CD9783154FE12D863B /* Debug */,
-				458E3F746383307BC5A87D26348CBEAF /* Release */,
+				51B93DB51D1CC1E505A5C098E08DA875 /* Debug */,
+				28B0154D2AEE6238586174FDE384145A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -782,8 +798,8 @@
 		3BF39DB5717DD047D0EBA198A9D5451F /* Build configuration list for PBXNativeTarget "GGWebViewJavascriptBridge" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7E2E68D8FF48C92FAA27123609027B76 /* Debug */,
-				C38E3AD62C3FEA8D583685591DC6BD93 /* Release */,
+				B54A814627782D656062EF482093891F /* Debug */,
+				B6DE7178EB8436DF71E36A6664375286 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -791,8 +807,8 @@
 		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8DE5143C03248BB6CD542DE3963D6F3A /* Debug */,
-				9E406C6AAF85E580207CD97B0044DEAB /* Release */,
+				90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */,
+				9553C89E183877A5CB2F3C6801BEC129 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -800,8 +816,8 @@
 		6A709C4FDAD7C603C0130B5EB405BB4D /* Build configuration list for PBXNativeTarget "Pods-GGWebViewJavascriptBridge_Tests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				490C4A71B5B62B7777FEDE4C9C608F90 /* Debug */,
-				22C7A1E4A1B94C49DC1077ED632C58AC /* Release */,
+				77408916121BF6010CE15FE983210DEE /* Debug */,
+				E44C45051F52AC18D5D4C98D5EA499FA /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

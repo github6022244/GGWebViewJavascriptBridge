@@ -90,13 +90,16 @@
     _base.delegate = self;
 }
 
-
 - (void)WKFlushMessageQueue {
+    __weak typeof(self) weakSelf = self;
     [_webView evaluateJavaScript:[_base webViewJavascriptFetchQueyCommand] completionHandler:^(NSString* result, NSError* error) {
+        __strong typeof(weakSelf) strongSelf = weakSelf;
+        if (!strongSelf) return;
+        
         if (error != nil) {
             NSLog(@"WebViewJavascriptBridge: WARNING: Error when trying to fetch data from WKWebView: %@", error);
         }
-        [_base flushMessageQueue:result];
+        [strongSelf->_base flushMessageQueue:result];
     }];
 }
 
